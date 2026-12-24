@@ -262,7 +262,7 @@
 				"Id": "AA_BC_AchievementCounter",
 				"MarkActionApplied": true,
 				"Trigger": "DayEnding",
-				"Condition": "PLAYER_STAT Current bc_hasbooks 1",
+				"Condition": "PLAYER_HAS_MAIL ALL Si.BC_UnlockedBooks",
 				"Actions": [
 					"IncrementStat bc_achievement 2", // add total number of books this mod adds to the achievement counter
 				]
